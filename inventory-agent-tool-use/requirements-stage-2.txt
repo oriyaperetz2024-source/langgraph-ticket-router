@@ -1,0 +1,5 @@
+supabase==2.31.0
+langchain-core==1.8.5
+pydantic==2.14.4
+psycopg[binary]==3.3.2
+httpx==0.28.1
